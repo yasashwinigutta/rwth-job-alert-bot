@@ -116,3 +116,14 @@ https://www.rwth-aachen.de/...
 ## Motivation
 
 As a Master's student in **Robotic Systems Engineering at RWTH Aachen University**, I wanted an automated assistant that continuously monitors relevant HiWi opportunities in AI, Robotics, Mechanical Engineering and Autonomous Systems, and notifies me instantly without requiring manual searches and save some of my time.
+
+
+## License
+
+Copyright © 2026 Yasashwini Gutta.
+
+This project is licensed under the GNU Affero General Public License v3.0 or later (AGPL-3.0-or-later). See the [LICENSE](LICENSE) file for details.
+
+For commercial licensing enquiries, custom integrations, or collaboration opportunities, please contact the repository owner.
+
+Commercial licensing under alternative terms is subject to a separate written agreement.
